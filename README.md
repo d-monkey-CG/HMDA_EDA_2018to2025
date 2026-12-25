@@ -2,6 +2,8 @@
 
 Final report: https://docs.google.com/document/d/17cVWu9E9xPGCeXm7hQpR3DpDZPBuYsbzmfBWkbeHSXo/edit?usp=sharing
 
+Slideshow: https://docs.google.com/presentation/d/191zINzg988Dnel5aYpOuM9u-brmS1dl3yanUIrnqvFg/edit?usp=sharing
+
 ## Project Overview
 
 This project analyzes mortgage application approval patterns in Texas using data from the Home Mortgage Disclosure Act (HMDA). The objective is to investigate the relationship between applicant financial characteristics and mortgage approval outcomes, with particular attention to debt-to-income (DTI) ratios, loan amounts, applicant income, and mortgage loan types.
