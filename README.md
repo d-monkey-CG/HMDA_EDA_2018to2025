@@ -1,4 +1,4 @@
-# Mortgage Approval Analysis: Texas HMDA Data (2018–2025)
+# Mortgage Approval Analysis: HMDA Data (2018–2025)
 
 Final report: https://docs.google.com/document/d/17cVWu9E9xPGCeXm7hQpR3DpDZPBuYsbzmfBWkbeHSXo/edit?usp=sharing
 
@@ -6,7 +6,7 @@ Slideshow: https://docs.google.com/presentation/d/191zINzg988Dnel5aYpOuM9u-brmS1
 
 ## Project Overview
 
-This project analyzes mortgage application approval patterns in Texas using data from the Home Mortgage Disclosure Act (HMDA). The objective is to investigate the relationship between applicant financial characteristics and mortgage approval outcomes, with particular attention to debt-to-income (DTI) ratios, loan amounts, applicant income, and mortgage loan types.
+This project analyzes mortgage application approval patterns in the United States using data from the Home Mortgage Disclosure Act (HMDA). The objective is to investigate the relationship between applicant financial characteristics and mortgage approval outcomes, with particular attention to debt-to-income (DTI) ratios, loan amounts, applicant income, and mortgage loan types.
 
 The analysis also examines changes in mortgage approval patterns between 2018 and 2025, focusing on the decline in mortgage denial rates observed during 2020 and 2021 and whether these trends differed across conventional, FHA, VA, and USDA/RHS loan programs.
 
