@@ -14,7 +14,7 @@ The project combines cloud data warehousing, SQL-based data transformation, expl
 
 ## Objectives
 
-- Analyze mortgage approval and denial trends across Texas from 2018–2025.
+- Analyze mortgage approval and denial trends across the United States from 2018–2025.
 - Investigate the relationship between applicant debt-to-income ratios and mortgage approval probability.
 - Examine how loan amounts and applicant income relate to approval outcomes.
 - Compare approval patterns across conventional and government-backed mortgage programs.
